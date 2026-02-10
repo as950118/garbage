@@ -1,0 +1,5 @@
+# SigNoz Connection Leak 조사 스크립트 전용 (Python 3.9+)
+requests>=2.28.0
+
+# 발생 시점별 시각화 (visualize_connection_leak_by_time.py) 에 필요
+matplotlib>=3.5.0
